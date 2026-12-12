@@ -6,6 +6,10 @@
 
 ## 简体中文
 
+### AI 时代，蜜蜂会王者归来
+
+新版蜜蜂会由**朱若华、陈祁、李明、华磊、李小虎**五人共同负责。老蜂友和新同行在这里重读当年的讨论，交流今天医院里用 AI 的实践。
+
 ### 从一张处方到医疗 AI，医院信息化同行在这里讨论了二十多年
 
 **蜜蜂会（MiForum）源自 2002 年 5 月创办的医学信息学论坛（Medical Informatics Forum），是中国早期医疗 IT 网络社区之一。** 据 [HIT 专家网 2014 年的报道](https://www.hit180.com/10310.html)，论坛注册会员一度达到 **2.6 万**。同年 7 月，MiForum 在北京协和医院举行青年学术交流活动，会上宣布将系列活动命名为“蜜蜂会”。
@@ -24,6 +28,10 @@
 
 ## 繁體中文
 
+### AI 時代，蜜蜂會王者歸來
+
+新版蜜蜂會由**朱若華、陳祁、李明、華磊、李小虎**五人共同負責。老蜂友和新夥伴在這裡重讀當年的討論，分享今天在醫院應用 AI 的經驗。
+
 ### 從一張處方到醫療 AI，醫院資訊同業在這裡討論了二十多年
 
 **蜜蜂會（MiForum）源自 2002 年 5 月創辦的醫學信息學論壇（Medical Informatics Forum），是中國早期的醫療資訊技術網路社群之一。** 據 [HIT 專家網 2014 年的報導](https://www.hit180.com/10310.html)，論壇註冊會員一度達到 **2.6 萬人**。同年 7 月，MiForum 在北京協和醫院舉辦青年學術交流活動，會中宣布將系列活動命名為「蜜蜂會」。
@@ -41,6 +49,10 @@
 [長文原文](#繁體長文) · [學習資源](#directory) · [產業與活動](#industry)
 
 ## English
+
+### MiForum Returns in the Age of AI
+
+**Zhu Ruohua (朱若华), Chen Qi (陈祁), Li Ming (李明), Hua Lei (华磊) and Li Xiaohu (李小虎)** jointly lead the new MiForum. Returning members and newcomers revisit early forum debates and share how hospitals use AI today.
 
 ### Two decades of hospital IT, from a prescription slip to clinical AI
 
