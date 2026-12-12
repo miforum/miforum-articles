@@ -1,5 +1,7 @@
 # MiForum articles on health informatics and AI
 
+[About MiForum and site directory](MiForum.md#english)　·　[All public links](MiForum.md#directory)
+
 [简体中文](README.md)　·　[繁體中文](README.zh-Hant.md)　·　**English**　·　[Live catalogue](https://beta.miforum.net.cn/en/articles)
 
 **28 articles**　·　10–12 December 2026

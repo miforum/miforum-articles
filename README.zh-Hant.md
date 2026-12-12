@@ -1,5 +1,7 @@
 # 蜜蜂會 MiForum 公開長文目錄
 
+[認識蜜蜂會與全站導覽](MiForum.md#繁體中文)　·　[全部免登入連結](MiForum.md#directory)
+
 [简体中文](README.md)　·　**繁體中文**　·　[English](README.en.md)　·　[官網繁體專欄](https://beta.miforum.net.cn/zh-hant/articles)
 
 **28 篇**　·　2026 年 12 月 10 日至 12 日

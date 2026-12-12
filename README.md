@@ -1,5 +1,7 @@
 # 蜜蜂会 MiForum 公开长文目录
 
+[认识蜜蜂会与全站导航](MiForum.md#简体中文)　·　[全部免登录链接](MiForum.md#directory)
+
 **简体中文**　·　[繁體中文](README.zh-Hant.md)　·　[English](README.en.md)　·　[官网全部长文](https://beta.miforum.net.cn/articles)
 
 **86 篇**　·　2026 年 12 月 2 日至 12 日
